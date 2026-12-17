@@ -38,12 +38,3 @@ Jilin University · Plate heat exchangers · Thermal management · CFD & working
 ![profile views](https://komarev.com/ghpvc/?username=YanMing-lxb&style=flat-square&color=0a0a0a&label=profile%20views)
 
 </div>
-
-## Featured Projects
-
-- **[PyTeXMK](https://github.com/YanMing-lxb/PyTeXMK)** — Automated LaTeX compilation CLI with multi-engine smart builds and automatic bibliography & index processing. ![PyPI](https://img.shields.io/pypi/v/pytexmk?style=flat-square&color=0a0a0a&labelColor=27272a&logo=pypi&logoColor=fafafa) ![stars](https://img.shields.io/github/stars/YanMing-lxb/PyTeXMK?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
-- **[GUET_Thesis_LaTeX](https://github.com/YanMing-lxb/GUET_Thesis_LaTeX)** — LaTeX thesis template for Master's and PhD dissertations at Guilin University of Electronic Technology. ![stars](https://img.shields.io/github/stars/YanMing-lxb/GUET_Thesis_LaTeX?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
-- **[YM-CV-Template](https://github.com/YanMing-lxb/YM-CV-Template)** — A clean LaTeX résumé and CV template. ![stars](https://img.shields.io/github/stars/YanMing-lxb/YM-CV-Template?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
-- **[YM-MOP-NSGA2](https://github.com/YanMing-lxb/YM-MOP-NSGA2)** — Multi-objective optimization with pymoo for discrete, continuous, and mixed variables, plus evaluation and plotting tools. ![stars](https://img.shields.io/github/stars/YanMing-lxb/YM-MOP-NSGA2?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
-- **[YM-CFD-Automatic-Simulation-Software](https://github.com/YanMing-lxb/YM-CFD-Automatic-Simulation-Software)** — Batch Fluent Meshing, Fluent solving and post-processing driven by experiment planning tables. ![stars](https://img.shields.io/github/stars/YanMing-lxb/YM-CFD-Automatic-Simulation-Software?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
-- **[egasp](https://github.com/YanMing-lxb/egasp)** — EG-ASP: Ethylene Glycol Aqueous Solution Properties query tool. ![stars](https://img.shields.io/github/stars/YanMing-lxb/egasp?style=flat-square&color=0a0a0a&labelColor=27272a&logo=github&logoColor=fafafa)
