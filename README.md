@@ -28,7 +28,6 @@
 
 <br><br>
 
-[![lxb-yanming@foxmail.com](https://img.shields.io/badge/lxb--yanming@foxmail.com-0a0a0a?style=flat-square&logo=maildotru&logoColor=white)](mailto:lxb-yanming@foxmail.com)
 ![profile views](https://komarev.com/ghpvc/?username=YanMing-lxb&style=flat-square&color=0a0a0a&label=profile%20views)
 
 </div>
